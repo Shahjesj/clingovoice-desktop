@@ -1,0 +1,10 @@
+# ClingoVoice — core dependencies (Python 3.10+)
+kokoro-onnx>=0.4.0
+onnxruntime>=1.20
+soundfile>=0.12
+numpy>=1.26
+customtkinter>=6.0
+
+# Tests only (not needed to run the app)
+pytest>=8.0
+Pillow>=10.0

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Kokoro model files — downloaded on first run, never committed (~338 MB)
+models/
+*.onnx
+*.bin
+
+# User-generated audio (except the bundled sample + pre-installed previews)
+*.wav
+!samples/*.wav
+!clingovoice/previews/*.wav
+*.mp3
+!samples/*.mp3
+
+# App data
+.clingovoice/
+output/
+ClingoVoice/
+.env
+.DS_Store
